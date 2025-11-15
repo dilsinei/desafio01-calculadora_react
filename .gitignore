@@ -7,9 +7,12 @@
 
 # testing
 /coverage
+/temp
+
 
 # production
 /build
+relatorio.txt
 
 # misc
 .DS_Store
