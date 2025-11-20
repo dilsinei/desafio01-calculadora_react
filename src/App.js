@@ -3,6 +3,7 @@ import { Container, Content, Display, Keypad } from "./styles";
 import Button from "./components/Button";
 import Header from "./components/Header";
 import { useState } from "react";
+import { evaluate } from "mathjs";
 
 const App = () => {
     const [value, setValue] = useState("0");
@@ -19,7 +20,7 @@ const App = () => {
 
         if (label === "=") {
             try {
-                let result = eval(value).toString();
+                let result = evaluate(value).toString();
                 if (result.length > 12) result = result.slice(0, 12);
                 setValue(result);
                 setLastResult(result);
